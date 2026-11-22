@@ -21,7 +21,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Aws+A/YL7ZH73ru1MfIWGVpddKE=
+			PxalimykZfd1Z72w7XU0aUbg2WQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -107,15 +107,6 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>Resources/es_US.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			/USV4prd1oy8g993n755H2PcEQQ=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
 		<key>Resources/fi.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash</key>
@@ -138,7 +129,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			hetYCwYnoH+t5B1slovPpaSstmk=
+			zvz768teA8y9ozUV4HNhdhZFqco=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -147,7 +138,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			e5qME1rO9E42BIUD00KLh1Y/cMU=
+			8bwhc3/sio11Ft2/Vne1VBaFGbc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -504,15 +495,6 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>Resources/sl.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			6wFVFWSjCHpslesBWS08tIdWEXQ=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
 		<key>Resources/sv.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash</key>
@@ -544,7 +526,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Le9L6hab+R2n3tiJxxQu2iqkerk=
+			HAak0S/ESamOoReFWo5z4NEQn+M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -587,7 +569,7 @@
 		</dict>
 		<key>version.plist</key>
 		<data>
-		i73slKmsBp5PG11z7N7nGORLnnM=
+		G8nxbYI1nGxFRir7yEc4EkpV2Kw=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -596,7 +578,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			adCg7+XRSYgboFKsSthKxVHQpM4=
+			I02+aExIAFQtU3heINMeziNOz58=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.driver.AppleHDAController" and anchor apple</string>
@@ -605,7 +587,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			853Mn55Za30W+pYsjg5g+G7b2k4=
+			TeT2ArbX9n3Ms6GxiVsy00nDDvw=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.audio.AppleHDAHALPlugIn" and anchor apple</string>
@@ -614,7 +596,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			rS4oEPO//VqL2K+i41sEkLocHk4=
+			CVNANXgvBjgZXlQjkzLtODLj6X4=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.driver.AppleHDAHardwareConfigDriver" and anchor apple</string>
@@ -623,7 +605,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			8C/PjrCp1BpxVR+JVWF8YSOZAFc=
+			gaoW70hl9EKWabAW0qLyb9tt1Rc=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.driver.AppleMikeyDriver" and anchor apple</string>
@@ -632,7 +614,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			iAh4B3+0B+gs0Yc9T7HgPzS/H9c=
+			mGG5lsWJvfxZTDdf7l+4QKo18vg=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.driver.DspFuncLib" and anchor apple</string>
@@ -641,7 +623,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			1wxlMCEk0D+nPOvORcyBnI3Mgyk=
+			iz9pzUQDrf72l+/cnWZ5AlOKg00=
 			</data>
 			<key>requirement</key>
 			<string>identifier "com.apple.iokit.IOHDAFamily" and anchor apple</string>
@@ -666,7 +648,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aRm1s0MK/HI+C+DjLgG37Lc6lEKW+xcEaww7i0NkHbM=
+			r1n9qeEUj634WTNpNnkF3laCb/Zvv5w0Ch6mpZZ+lMQ=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -752,15 +734,6 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>Resources/es_US.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			YhBs4ixhhkz1f5IVRhlkG3WEKhRB/oiDRCqgWZ8V8vQ=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
 		<key>Resources/fi.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash2</key>
@@ -783,7 +756,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0FH5XWRWS3XjawA36fLpFuYdu4NqWnJvfKmPfE6Fo2k=
+			/FJzizxBNEoGaMFHFbn7Gi59ljoUxEnhvKJt2u4zf88=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -792,7 +765,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			P8T1Ue9n5vJ9aRpNgzStZ6ycF2gqOfbWzMRwpdWoBgw=
+			z/jgR+keK+cscaCXemOsK78oWn37kvkhUyIg7N5P19w=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1305,15 +1278,6 @@
 			<key>optional</key>
 			<true/>
 		</dict>
-		<key>Resources/sl.lproj/Localizable.strings</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			JVcX23mkoht5VwR+OJmgmhRyGzbBRfSXsGYkmQv//Q4=
-			</data>
-			<key>optional</key>
-			<true/>
-		</dict>
 		<key>Resources/sv.lproj/Localizable.strings</key>
 		<dict>
 			<key>hash2</key>
@@ -1345,7 +1309,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S1Ttc3SR3VQRKF4FThkYydrKDyYhbrqFYqQxvgUgw4E=
+			XK+jk1X1j1JwkXwHdXtXDfejf2UM/JFhJZop3YGl+A8=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1390,7 +1354,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0CwA5eb1eA4FWsCPs53uuGVLVRMlQLac8SVMmFaBHbw=
+			ydUMAC8p6BCPMzoaqX+HnXJcEgaX9hUrSj1KD1bxoSQ=
 			</data>
 		</dict>
 	</dict>

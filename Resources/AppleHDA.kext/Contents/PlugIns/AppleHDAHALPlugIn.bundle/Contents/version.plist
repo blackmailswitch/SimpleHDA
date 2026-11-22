@@ -5,14 +5,14 @@
 	<key>BuildAliasOf</key>
 	<string>AppleHDA</string>
 	<key>BuildVersion</key>
-	<string>3837</string>
+	<string>465</string>
 	<key>CFBundleShortVersionString</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>CFBundleVersion</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>ProjectName</key>
 	<string>AppleHDA_frameworks</string>
 	<key>SourceVersion</key>
-	<string>600002000000000</string>
+	<string>540003000000000</string>
 </dict>
 </plist>

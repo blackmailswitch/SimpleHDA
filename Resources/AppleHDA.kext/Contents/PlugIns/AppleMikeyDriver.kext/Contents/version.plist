@@ -3,14 +3,14 @@
 <plist version="1.0">
 <dict>
 	<key>BuildVersion</key>
-	<string>7801</string>
+	<string>665</string>
 	<key>CFBundleShortVersionString</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>CFBundleVersion</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>ProjectName</key>
 	<string>AppleHDA</string>
 	<key>SourceVersion</key>
-	<string>600002000000000</string>
+	<string>540003000000000</string>
 </dict>
 </plist>

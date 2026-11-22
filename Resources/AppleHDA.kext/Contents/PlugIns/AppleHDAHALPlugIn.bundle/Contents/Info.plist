@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>BuildMachineOSBuild</key>
-	<string>23A344014</string>
+	<string>22A380019</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleExecutable</key>
 	<string>AppleHDAHALPlugIn</string>
 	<key>CFBundleGetInfoString</key>
-	<string>AppleHDAHALPlugIn 600.2, Copyright © 2000-2019 Apple Inc. All rights reserved.</string>
+	<string>AppleHDAHALPlugIn 540.3, Copyright © 2000-2019 Apple Inc. All rights reserved.</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.apple.audio.AppleHDAHALPlugIn</string>
 	<key>CFBundleInfoDictionaryVersion</key>
@@ -19,7 +19,7 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>CFBundleSignature</key>
 	<string>aaud</string>
 	<key>CFBundleSupportedPlatforms</key>
@@ -27,26 +27,26 @@
 		<string>MacOSX</string>
 	</array>
 	<key>CFBundleVersion</key>
-	<string>600.2</string>
+	<string>540.3</string>
 	<key>DTCompiler</key>
 	<string>com.apple.compilers.llvm.clang.1_0</string>
 	<key>DTPlatformBuild</key>
-	<string>24H12</string>
+	<string></string>
 	<key>DTPlatformName</key>
 	<string>macosx</string>
 	<key>DTPlatformVersion</key>
-	<string>15.8</string>
+	<string>14.8</string>
 	<key>DTSDKBuild</key>
-	<string>24H12</string>
+	<string>23J1t</string>
 	<key>DTSDKName</key>
-	<string>macosx15.8.internal</string>
+	<string>macosx14.8.internal</string>
 	<key>DTXcode</key>
-	<string>1630</string>
+	<string>1500</string>
 	<key>DTXcodeBuild</key>
-	<string>16E6052g</string>
+	<string>15E6079e</string>
 	<key>LSMinimumSystemVersion</key>
-	<string>15.8</string>
+	<string>14.8</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>AppleHDAHALPlugIn 600.2, Copyright © 2000-2019 Apple Inc. All rights reserved.</string>
+	<string>AppleHDAHALPlugIn 540.3, Copyright © 2000-2019 Apple Inc. All rights reserved.</string>
 </dict>
 </plist>
