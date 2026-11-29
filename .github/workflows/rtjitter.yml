@@ -1,0 +1,20 @@
+name: rtjitter
+on:
+  push:
+    branches: [rtjitter-build]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile (universal x86_64 + arm64)
+        run: |
+          clang -O2 -Wall -mmacosx-version-min=10.15 -arch x86_64 -arch arm64 -o rtjitter rtjitter.c
+          file rtjitter
+          chmod +x rtjitter
+          zip rtjitter.zip rtjitter
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rtjitter-macos
+          path: rtjitter.zip
