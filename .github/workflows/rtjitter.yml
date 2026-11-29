@@ -11,9 +11,10 @@ jobs:
       - name: Compile (universal x86_64 + arm64)
         run: |
           clang -O2 -Wall -mmacosx-version-min=10.15 -arch x86_64 -arch arm64 -o rtjitter rtjitter.c
-          file rtjitter
-          chmod +x rtjitter
-          zip rtjitter.zip rtjitter
+          clang -O2 -Wall -mmacosx-version-min=10.15 -arch x86_64 -arch arm64 -o rtjitter-mt rtjitter_mt.c -lpthread
+          file rtjitter rtjitter-mt
+          chmod +x rtjitter rtjitter-mt
+          zip rtjitter.zip rtjitter rtjitter-mt
       - uses: actions/upload-artifact@v4
         with:
           name: rtjitter-macos
